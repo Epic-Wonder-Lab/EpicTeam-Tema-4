@@ -47,5 +47,5 @@ El archivo `Assets/Scene/Yate.unity` parece ser solo el escenario del barco.
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Empren/Tema-4` de `Epic-Repository` (privado).
+- Versión en Unity 6: rama [`Empren/Tema-4`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Empren/Tema-4) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
 - Anterior: [Epic-Tema3](https://github.com/Epic-Wonder-Lab/Epic-Tema3). Siguiente: [Epic-Tema5](https://github.com/Epic-Wonder-Lab/Epic-Tema5).
